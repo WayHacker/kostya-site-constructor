@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Костя Дротиков — фотограф: эмоции, которые хочется пересматривать</title>
+  <meta name="description" content="Фотограф Костя Дротиков: живые портреты и истории без лишней обработки. Снимаю на Sony Alpha 9 II и ловлю настоящие эмоции. Съёмка от часа до полного дня, готовые кадры через 10 дней.">
+  <meta name="theme-color" content="#0B1B2F">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Костя Дротиков — фотограф: эмоции, которые хочется пересматривать">
+  <meta property="og:description" content="Ловлю настоящие эмоции — и кайфую, когда ты видишь готовые кадры. Снимаю на Sony Alpha 9 II.">
+  <meta property="og:image" content="assets/web/IMG_4007.jpg">
+  <meta property="og:image:alt" content="Фотография Кости Дротикова, снятая на Sony Alpha 9 II">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Костя Дротиков — фотограф">
+  <meta name="twitter:description" content="Ловлю настоящие эмоции — и кайфую, когда ты видишь готовые кадры.">
+  <meta name="twitter:image" content="assets/web/IMG_4007.jpg">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Скрывать блоки до появления можно только при работающем JS.
+       Если скрипты выключены — контент сразу виден. -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+  <a class="skip-link" id="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- ── Шапка ─────────────────────────────────────────────────────────── -->
+  <header class="site-header" id="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" id="brand" href="#top">Костя Дротиков</a>
+      <nav class="site-nav" id="nav" aria-label="Основная навигация"></nav>
+      <a class="header-cta" id="header-cta" href="#contact">Написать</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ── 00. Hero ────────────────────────────────────────────────────── -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="hero__media">
+        <img class="hero__img" id="hero-img"
+             src="assets/web/IMG_4007.jpg"
+             alt="Фотография Кости Дротикова: кадр на Sony Alpha 9 II, светлый верх и глубокий тёмный низ"
+             fetchpriority="high" decoding="async" width="1800" height="1200">
+      </div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <div class="wrap hero__inner">
+        <p class="hero__eyebrow" id="hero-eyebrow">Фотограф · эмоции · Sony Alpha 9 II</p>
+        <h1 class="hero__name" id="hero-name">Костя Дротиков</h1>
+        <p class="hero__tagline" id="hero-tagline">Ловлю настоящие эмоции — и кайфую, когда ты видишь готовые кадры.</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--accent" id="hero-cta" href="#portfolio">Смотреть портфолио</a>
+          <ul class="socials" id="hero-socials" aria-label="Связаться"></ul>
+        </div>
+      </div>
+
+      <a class="hero__scroll" id="hero-scroll" href="#portfolio">
+        <span class="hero__scroll-text" id="hero-scroll-text">Листайте</span>
+        <span class="icon" data-icon="arrowDown" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ── 01. Портфолио ───────────────────────────────────────────────── -->
+    <section class="section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow"><span class="eyebrow__num" id="portfolio-num">01</span></p>
+          <h2 class="section-title" id="portfolio-title">Портфолио</h2>
+          <p class="section-lead" id="portfolio-lead">
+            Несколько кадров из моего портфолио. Понравились — напиши, сделаю тебе такие же.
+          </p>
+        </header>
+
+        <ul class="gallery" id="gallery"></ul>
+        <p class="gallery-note" id="portfolio-note">Все работы — в галерее / по запросу</p>
+      </div>
+    </section>
+
+    <!-- ── 02. Обо мне ─────────────────────────────────────────────────── -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about__grid">
+        <figure class="about__figure">
+          <div class="about__frame">
+            <img class="about__photo" id="about-photo"
+                 src="assets/web/IMG_4002.jpg"
+                 alt="Костя Дротиков, фотограф: вертикальный кадр в тёплом свете"
+                 loading="lazy" decoding="async" width="1200" height="1800">
+          </div>
+          <figcaption class="about__caption" id="about-caption">
+            Костя. Sony Alpha 9 II. Минимум обработки — максимум эмоций.
+          </figcaption>
+        </figure>
+
+        <div class="about__body">
+          <p class="eyebrow"><span class="eyebrow__num" id="about-num">02</span></p>
+          <h2 class="section-title" id="about-title">Обо мне</h2>
+          <div class="about__text" id="about-text"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 03. Услуги и цены ───────────────────────────────────────────── -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow"><span class="eyebrow__num" id="pricing-num">03</span></p>
+          <h2 class="section-title" id="pricing-title">Услуги и цены</h2>
+          <p class="section-lead" id="pricing-lead">
+            Стоимость включает съёмку, обработку и готовую галерею. Дорога в пределах города — уже внутри.
+          </p>
+        </header>
+
+        <div class="pricing" id="pricing-list"></div>
+        <p class="section-note" id="pricing-note">
+          Бронь — 30% предоплатой. Если планы изменятся, перенесём дату без потерь.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── 04. Как проходит съёмка ─────────────────────────────────────── -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow"><span class="eyebrow__num" id="process-num">04</span></p>
+          <h2 class="section-title" id="process-title">Как проходит съёмка</h2>
+          <p class="section-lead" id="process-lead">Четыре шага — от первого сообщения до готовой галереи.</p>
+        </header>
+
+        <ol class="process" id="process-list"></ol>
+      </div>
+    </section>
+
+    <!-- ── 05. Контакты ────────────────────────────────────────────────── -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__grid">
+        <div class="contact__copy">
+          <p class="eyebrow"><span class="eyebrow__num" id="contact-num">05</span></p>
+          <h2 class="contact__title" id="contact-title">Давай поработаем</h2>
+          <p class="contact__lead" id="contact-lead">
+            Понравились фотографии? Напиши — придумаем твою съёмку. Отвечаю лично и быстро.
+          </p>
+          <ul class="contact__links" id="contact-buttons" aria-label="Способы связи"></ul>
+        </div>
+
+        <div class="form-card">
+          <h3 class="form-card__title" id="form-title">Заявка на съёмку</h3>
+
+          <form class="form" id="lead-form" novalidate>
+            <div class="field">
+              <label for="f-name">Как тебя зовут <span aria-hidden="true">*</span></label>
+              <input id="f-name" name="name" type="text" placeholder="Имя" autocomplete="name"
+                     required aria-describedby="f-name-error">
+              <p class="field__error" id="f-name-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-contact">Телефон, Telegram или e-mail <span aria-hidden="true">*</span></label>
+              <input id="f-contact" name="contact" type="text" placeholder="+7 968 000-00-00"
+                     autocomplete="tel" required aria-describedby="f-contact-error">
+              <p class="field__error" id="f-contact-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-date">Дата съёмки</label>
+              <input id="f-date" name="date" type="date" aria-describedby="f-date-error">
+              <p class="field__error" id="f-date-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-interest">Что интересует</label>
+              <select id="f-interest" name="interest"></select>
+            </div>
+
+            <div class="field field--honey" aria-hidden="true">
+              <label for="f-gotcha">Не заполняйте это поле</label>
+              <input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn--accent form__submit" id="form-submit" type="submit">
+              Отправить заявку
+            </button>
+
+            <p class="form__hint" id="form-hint">Поля с * обязательны</p>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="form__success" id="form-success" hidden>
+            <p class="form__success-text" id="form-success-text"></p>
+            <button class="btn btn--ghost" type="button" id="form-again">Отправить ещё одну</button>
+          </div>
+
+          <p class="form-card__note" id="form-note">Отвечаю лично, без менеджеров и автоворонок.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── Футер ─────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p class="site-footer__name" id="footer-name">Костя Дротиков</p>
+      <p class="site-footer__meta">
+        <span id="footer-year">2026</span> · <span id="footer-rights">Все права защищены</span>
+        · <span id="footer-note">Одна страница, ни одного трекера</span>
+      </p>
+      <ul class="socials socials--footer" id="footer-socials" aria-label="Социальные сети"></ul>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Наверх">
+    <span class="icon" data-icon="arrowUp" aria-hidden="true"></span>
+  </button>
+
+  <!-- ── Лайтбокс ──────────────────────────────────────────────────────── -->
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр фотографии">
+    <div class="lightbox__bar">
+      <p class="lightbox__counter" id="lb-counter">1 / 9</p>
+      <button class="lb-btn" type="button" data-lb-close aria-label="Закрыть">
+        <span class="icon" data-icon="close" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div class="lightbox__stage">
+      <button class="lb-btn lb-btn--nav lb-btn--prev" type="button" data-lb-prev aria-label="Предыдущая">
+        <span class="icon" data-icon="arrowLeft" aria-hidden="true"></span>
+      </button>
+      <img class="lightbox__img" id="lb-img" alt="Фотография из портфолио" decoding="async">
+      <button class="lb-btn lb-btn--nav lb-btn--next" type="button" data-lb-next aria-label="Следующая">
+        <span class="icon" data-icon="arrowRight" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <p class="lightbox__caption" id="lb-caption"></p>
+  </dialog>
+
+  <noscript>
+    <p class="noscript">
+      Костя Дротиков — фотограф. Живые портреты и настоящие эмоции, минимум обработки. Снимаю на Sony Alpha 9 II.<br>
+      Telegram: <a href="https://t.me/EnduroBudny">@EnduroBudny</a> ·
+      Телефон: <a href="tel:+79680163272">+7 968 016-32-72</a> ·
+      WhatsApp: <a href="https://wa.me/79680163272">+7 968 016-32-72</a>
+    </p>
+  </noscript>
+
+  <script src="js/content.js"></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
+
+
